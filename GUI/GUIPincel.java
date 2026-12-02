@@ -127,8 +127,7 @@ public class GUIPincel extends JFrame {
 
     private class OyenteMatriz implements ActionListener {
         public void actionPerformed(ActionEvent e) {
-            // Por ahora no hace nada.
-            String s=e.getActionCommand();
+            String s=e.getActionCommand(); //"f-c"
             String[] filaCol=s.split("-");
             int fila=Integer.parseInt(filaCol[0]);
             int columna=Integer.parseInt(filaCol[1]);
@@ -145,7 +144,6 @@ public class GUIPincel extends JFrame {
 
     private class OyenteBotonPincel implements ActionListener {
         public void actionPerformed(ActionEvent e) {
-            // Por ahora no hace nada.
             int rojoAnterior=nuevoColor.obtenerRojo();
             int verdeAnterior=nuevoColor.obtenerVerde();
             int azulAnterior=nuevoColor.obtenerAzul();
@@ -173,7 +171,6 @@ public class GUIPincel extends JFrame {
 
     private class OyenteBotonCheckBox implements ActionListener {
         public void actionPerformed(ActionEvent e) {
-            // Por ahora no hace nada.
             boolean marcado = consultar.isSelected();
 
             for (int i = 0; i < matriz.cantFilas(); i++) {

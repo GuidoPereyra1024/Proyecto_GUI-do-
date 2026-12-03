@@ -50,7 +50,6 @@ public class GUIPincel extends JFrame {
 
     private void inicializarPanelMatriz() {
         panelMatriz = new JPanel();
-        panelMatriz.setBackground(Color.GREEN);
         panelMatriz.setLayout(new GridLayout(
                 matriz.cantFilas(),
                 matriz.cantColumnas()));

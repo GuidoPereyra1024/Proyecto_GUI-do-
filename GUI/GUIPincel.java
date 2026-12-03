@@ -50,7 +50,7 @@ public class GUIPincel extends JFrame {
 
     private void inicializarPanelMatriz() {
         panelMatriz = new JPanel();
-
+        panelMatriz.setBackground(Color.GREEN);
         panelMatriz.setLayout(new GridLayout(
                 matriz.cantFilas(),
                 matriz.cantColumnas()));
@@ -127,7 +127,7 @@ public class GUIPincel extends JFrame {
 
     private class OyenteMatriz implements ActionListener {
         public void actionPerformed(ActionEvent e) {
-            String s=e.getActionCommand(); //"f-c"
+            String s=e.getActionCommand(); //"f-c" 
             String[] filaCol=s.split("-");
             int fila=Integer.parseInt(filaCol[0]);
             int columna=Integer.parseInt(filaCol[1]);

@@ -1,2 +1,2 @@
-# Proyecto_GUI-do-
+# Proyecto_GUI
 Pereyra Guido y Santicchia Agustin
